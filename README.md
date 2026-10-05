@@ -31,6 +31,7 @@ whole page, or give each block of a list its own.
 ![Maintainer](https://img.shields.io/badge/Maintainer-Raphael_Vrient-733d90)
 [![Licence](https://img.shields.io/badge/Licence-MIT-8C6A3F)](LICENSE)
 ![Platforms](https://img.shields.io/badge/Platforms-Android,_iOS,_macOS,_Windows,_Linux,_Web-22375C.svg)
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=ZN6D382YQAV5N)
 
 ## Install
 
@@ -161,3 +162,14 @@ Coming from 1.x or 0.1.x, see the [CHANGELOG](CHANGELOG.md).
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## More from COMAPPS
+
+Scroll effects for Flutter:
+
+| Package | What it does |
+| --- | --- |
+| [simple_reveal](https://pub.dev/packages/simple_reveal) | Scroll reveal widgets, in pure Dart. |
+
+Every package COMAPPS publishes is listed at
+[packages.comapps.be](https://packages.comapps.be).

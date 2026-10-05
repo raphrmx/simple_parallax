@@ -3,10 +3,12 @@ description: >-
   Parallax widgets for Flutter, in pure Dart with no dependencies. A container
   mode and a per-item mode, either axis, with a drift, a zoom, a blur and an
   overlay set on their own.
-version: 2.4.1
+version: 2.4.2
 homepage: https://packages.comapps.be/simple_parallax/
 repository: https://github.com/raphrmx/simple_parallax
 issue_tracker: https://github.com/raphrmx/simple_parallax/issues
+funding:
+  - https://www.paypal.com/donate/?hosted_button_id=ZN6D382YQAV5N
 
 screenshots:
   - description: Parallax backgrounds for Flutter, in pure Dart with no dependencies.
