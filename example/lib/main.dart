@@ -2,6 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.22 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:simple_parallax/simple_parallax.dart';
 import 'package:video_player/video_player.dart';
